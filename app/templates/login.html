@@ -1,0 +1,10 @@
+{{y}}
+LOGIN PAGE
+<form action="{% url 'logindata' %}" method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{msg}}  <br><br>
+    Email : <input type="email" name="lemail" value="{{email}}">  <br><br>
+    pass : <input type="text" name="lpass">  <br><br>
+     <button type="submit">login</button> <br><br>
+     if-not reg<button type="submit">sign up</button>
+</form>
